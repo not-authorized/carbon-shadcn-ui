@@ -41,7 +41,7 @@ export const CarbonDataTableBody = React.forwardRef<HTMLTableSectionElement, Car
   ({ className, zebra, ...props }, ref) => (
     <tbody
       ref={ref}
-      className={cn(zebra && '[&>*:nth-child(odd)]:bg-layer-01 [&>*:nth-child(even)]:bg-ui-01', className)}
+      className={cn(zebra && '[&>*:nth-child(odd)]:bg-layer-01 [&>*:nth-child(even)]:bg-layer-02', className)}
       {...props}
     />
   )
@@ -54,7 +54,7 @@ export const CarbonDataTableRow = React.forwardRef<
 >(({ className, ...props }, ref) => (
   <tr
     ref={ref}
-    className={cn('border-b border-ui-03 hover:bg-hover-row transition-colors', className)}
+    className={cn('border-b border-ui-03 hover:bg-hover-row', className)}
     {...props}
   />
 ));

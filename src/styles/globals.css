@@ -4,11 +4,11 @@
 
 :root {
   --font-size: 14px;
-  
+
   /* Carbon Design System Color Tokens - Light Theme */
   --background: #ffffff;
   --foreground: #161616;
-  
+
   /* UI Backgrounds */
   --ui-background: #ffffff;
   --ui-01: #f4f4f4;
@@ -16,13 +16,13 @@
   --ui-03: #e0e0e0;
   --ui-04: #8d8d8d;
   --ui-05: #161616;
-  
+
   /* Interactive colors */
   --interactive-01: #0f62fe;
   --interactive-02: #393939;
   --interactive-03: #0f62fe;
   --interactive-04: #0f62fe;
-  
+
   /* Hover states */
   --hover-primary: #0353e9;
   --hover-primary-text: #0043ce;
@@ -32,14 +32,14 @@
   --hover-selected-ui: #cacaca;
   --hover-danger: #ba1b23;
   --hover-row: #e8e8e8;
-  
+
   /* Active states */
   --active-primary: #002d9c;
   --active-secondary: #6f6f6f;
   --active-tertiary: #002d9c;
   --active-ui: #c6c6c6;
   --active-danger: #750e13;
-  
+
   /* Text colors */
   --text-01: #161616;
   --text-02: #525252;
@@ -47,47 +47,47 @@
   --text-04: #ffffff;
   --text-05: #6f6f6f;
   --text-error: #da1e28;
-  
+
   /* Link */
   --link-01: #0f62fe;
   --link-02: #0043ce;
-  
+
   /* Icon */
   --icon-01: #161616;
   --icon-02: #525252;
   --icon-03: #ffffff;
-  
+
   /* Field */
   --field-01: #f4f4f4;
   --field-02: #ffffff;
-  
+
   /* Border */
   --border-subtle: #e0e0e0;
   --border-strong: #8d8d8d;
   --border-inverse: #161616;
-  
+
   /* Support colors */
   --support-error: #da1e28;
   --support-success: #24a148;
   --support-warning: #f1c21b;
   --support-info: #0043ce;
-  
+
   /* Focus */
   --focus: #0f62fe;
-  
+
   /* Inverse */
   --inverse: #161616;
-  
+
   /* Layer */
   --layer-01: #f4f4f4;
   --layer-02: #ffffff;
   --layer-03: #e0e0e0;
   --layer-accent-01: #e0e0e0;
-  
+
   /* Skeleton */
   --skeleton-01: #e8e8e8;
   --skeleton-02: #c6c6c6;
-  
+
   /* Carbon spacing scale (2px base) */
   --spacing-01: 0.125rem; /* 2px */
   --spacing-02: 0.25rem;  /* 4px */
@@ -102,14 +102,14 @@
   --spacing-11: 5rem;     /* 80px */
   --spacing-12: 6rem;     /* 96px */
   --spacing-13: 10rem;    /* 160px */
-  
+
   --font-weight-light: 300;
   --font-weight-normal: 400;
   --font-weight-medium: 500;
   --font-weight-semibold: 600;
-  
+
   --radius: 0px;
-  
+
   /* Sidebar colors */
   --sidebar: #f4f4f4;
   --sidebar-foreground: #161616;
@@ -125,7 +125,7 @@
   /* Carbon Design System Color Tokens - Dark Theme (Gray 100) */
   --background: #161616;
   --foreground: #f4f4f4;
-  
+
   /* UI Backgrounds */
   --ui-background: #161616;
   --ui-01: #262626;
@@ -133,13 +133,13 @@
   --ui-03: #525252;
   --ui-04: #8d8d8d;
   --ui-05: #f4f4f4;
-  
+
   /* Interactive colors */
   --interactive-01: #0f62fe;
   --interactive-02: #6f6f6f;
   --interactive-03: #ffffff;
   --interactive-04: #4589ff;
-  
+
   /* Hover states */
   --hover-primary: #0353e9;
   --hover-primary-text: #4589ff;
@@ -149,14 +149,14 @@
   --hover-selected-ui: #525252;
   --hover-danger: #ba1b23;
   --hover-row: #353535;
-  
+
   /* Active states */
   --active-primary: #002d9c;
   --active-secondary: #393939;
   --active-tertiary: #c6c6c6;
   --active-ui: #525252;
   --active-danger: #750e13;
-  
+
   /* Text colors */
   --text-01: #f4f4f4;
   --text-02: #c6c6c6;
@@ -164,47 +164,47 @@
   --text-04: #161616;
   --text-05: #525252;
   --text-error: #ff8389;
-  
+
   /* Link */
   --link-01: #78a9ff;
   --link-02: #a6c8ff;
-  
+
   /* Icon */
   --icon-01: #f4f4f4;
   --icon-02: #c6c6c6;
   --icon-03: #161616;
-  
+
   /* Field */
   --field-01: #262626;
   --field-02: #393939;
-  
+
   /* Border */
   --border-subtle: #393939;
   --border-strong: #8d8d8d;
   --border-inverse: #f4f4f4;
-  
+
   /* Support colors */
   --support-error: #ff8389;
   --support-success: #42be65;
   --support-warning: #f1c21b;
   --support-info: #4589ff;
-  
+
   /* Focus */
   --focus: #ffffff;
-  
+
   /* Inverse */
   --inverse: #f4f4f4;
-  
+
   /* Layer */
   --layer-01: #262626;
   --layer-02: #393939;
   --layer-03: #525252;
   --layer-accent-01: #393939;
-  
+
   /* Skeleton */
   --skeleton-01: #353535;
   --skeleton-02: #525252;
-  
+
   /* Sidebar colors */
   --sidebar: #262626;
   --sidebar-foreground: #f4f4f4;
@@ -219,33 +219,33 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  
+
   /* UI colors */
   --color-ui-01: var(--ui-01);
   --color-ui-02: var(--ui-02);
   --color-ui-03: var(--ui-03);
   --color-ui-04: var(--ui-04);
   --color-ui-05: var(--ui-05);
-  
+
   /* Interactive */
   --color-interactive-01: var(--interactive-01);
   --color-interactive-02: var(--interactive-02);
   --color-interactive-03: var(--interactive-03);
   --color-interactive-04: var(--interactive-04);
-  
+
   /* Hover */
   --color-hover-primary: var(--hover-primary);
   --color-hover-secondary: var(--hover-secondary);
   --color-hover-tertiary: var(--hover-tertiary);
   --color-hover-ui: var(--hover-ui);
   --color-hover-danger: var(--hover-danger);
-  
+
   /* Active */
   --color-active-primary: var(--active-primary);
   --color-active-secondary: var(--active-secondary);
   --color-active-tertiary: var(--active-tertiary);
   --color-active-ui: var(--active-ui);
-  
+
   /* Text */
   --color-text-01: var(--text-01);
   --color-text-02: var(--text-02);
@@ -253,46 +253,46 @@
   --color-text-04: var(--text-04);
   --color-text-05: var(--text-05);
   --color-text-error: var(--text-error);
-  
+
   /* Link */
   --color-link-01: var(--link-01);
   --color-link-02: var(--link-02);
-  
+
   /* Icon */
   --color-icon-01: var(--icon-01);
   --color-icon-02: var(--icon-02);
   --color-icon-03: var(--icon-03);
-  
+
   /* Field */
   --color-field-01: var(--field-01);
   --color-field-02: var(--field-02);
-  
+
   /* Border */
   --color-border: var(--border-subtle);
   --color-border-subtle: var(--border-subtle);
   --color-border-strong: var(--border-strong);
-  
+
   /* Support */
   --color-support-error: var(--support-error);
   --color-support-success: var(--support-success);
   --color-support-warning: var(--support-warning);
   --color-support-info: var(--support-info);
-  
+
   /* Focus */
   --color-focus: var(--focus);
-  
+
   /* Inverse */
   --color-inverse: var(--inverse);
-  
+
   /* Layer */
   --color-layer-01: var(--layer-01);
   --color-layer-02: var(--layer-02);
   --color-layer-03: var(--layer-03);
-  
+
   /* Skeleton */
   --color-skeleton-01: var(--skeleton-01);
   --color-skeleton-02: var(--skeleton-02);
-  
+
   /* Sidebar */
   --color-sidebar: var(--sidebar);
   --color-sidebar-foreground: var(--sidebar-foreground);
